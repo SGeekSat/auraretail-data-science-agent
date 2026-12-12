@@ -30,13 +30,12 @@ The primary business goals are to:
 ``` text
 .
 ├── 01_day_in_the_life_dsa_walkthrough.ipynb
-├── screenshots/
+├── docs/images/
 │   └── <screenshots of completed lab stages>
 └── README.md
 ```
 
-Add your screenshots to the `screenshots/` directory and update the
-filenames above if you choose to list them individually.
+
 
 ## Notebook workflow
 
